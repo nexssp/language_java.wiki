@@ -8,7 +8,7 @@ Solution: Make sure your JDK and Java Runtime match.
 49 = Java 5  
 50 = Java 6  
 51 = Java 7  
-52 = Java 8 _ This one I got installed by default on my machine_
+52 = Java 8  _This one I got installed by default on my machine_
 53 = Java 9  
 54 = Java 10  
 55 = Java 11  
