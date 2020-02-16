@@ -8,10 +8,10 @@ Solution: Make sure your JDK and Java Runtime match.
 49 = Java 5  
 50 = Java 6  
 51 = Java 7  
-52 = Java 8  _This one I got installed by default on my machine_ SET compiler: nexss java default compiler java8
+52 = Java 8  _This one I got installed by default on my machine_ SET compiler: `nexss java default compiler java8`
 53 = Java 9  
 54 = Java 10  
 55 = Java 11  
 56 = Java 12  
-57 = Java 13  Set Compiler by: nexss java default compiler java13
+57 = Java 13  Set Compiler by: `nexss java default compiler java13`
 58 = Java 14  
